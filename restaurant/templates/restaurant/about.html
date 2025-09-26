@@ -1,0 +1,157 @@
+{% extends 'restaurant/base.html' %} {% block title %}About - Little Lemon
+Restaurant{% endblock %} {% block extra_css %}
+<style>
+  .about-section {
+    background: white;
+    padding: 3rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin: 2rem 0;
+  }
+
+  .about-section h2 {
+    color: #2c3e50;
+    margin-bottom: 1.5rem;
+    font-size: 2rem;
+  }
+
+  .about-section p {
+    color: #666;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+  }
+
+  .story-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin: 3rem 0;
+  }
+
+  .story-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+
+  .story-card h3 {
+    color: #f39c12;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+  }
+
+  .story-card p {
+    color: #666;
+    line-height: 1.6;
+  }
+
+  .chef-section {
+    background: linear-gradient(135deg, #f39c12, #e67e22);
+    color: white;
+    padding: 3rem;
+    border-radius: 10px;
+    text-align: center;
+    margin: 2rem 0;
+  }
+
+  .chef-section h2 {
+    margin-bottom: 1.5rem;
+    font-size: 2rem;
+  }
+
+  .chef-section p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+    color: white;
+  }
+</style>
+{% endblock %} {% block content %}
+<h1 class="page-title">About Little Lemon</h1>
+
+<div class="about-section">
+  <h2>Our Story</h2>
+  <p>
+    Little Lemon opened its doors in 2010 with a simple mission: to bring the
+    authentic flavors of the Mediterranean to our local community. What started
+    as a small family-owned restaurant has grown into a beloved neighborhood
+    gathering place.
+  </p>
+
+  <p>
+    Our founders, Mario and Adriana, immigrated from Italy with cherished family
+    recipes passed down through generations. They envisioned a place where
+    fresh, high-quality ingredients would be transformed into memorable dining
+    experiences.
+  </p>
+
+  <p>
+    Today, Little Lemon continues to honor those traditions while embracing
+    modern culinary innovations. Every dish is prepared with care, using locally
+    sourced ingredients whenever possible, and served in a warm, welcoming
+    atmosphere that feels like home.
+  </p>
+</div>
+
+<div class="story-grid">
+  <div class="story-card">
+    <h3>Fresh Ingredients</h3>
+    <p>
+      We partner with local farms and suppliers to ensure that every ingredient
+      meets our high standards for freshness and quality. From vine-ripened
+      tomatoes to fresh herbs, every component is carefully selected.
+    </p>
+  </div>
+
+  <div class="story-card">
+    <h3>Traditional Recipes</h3>
+    <p>
+      Our menu features time-honored recipes that have been perfected over
+      generations. Each dish tells a story of tradition, culture, and the
+      passion for authentic Mediterranean cuisine.
+    </p>
+  </div>
+
+  <div class="story-card">
+    <h3>Community Focus</h3>
+    <p>
+      Little Lemon is more than just a restaurant—it's a community hub where
+      neighbors become friends and every guest is treated like family. We're
+      proud to be part of this vibrant neighborhood.
+    </p>
+  </div>
+</div>
+
+<div class="chef-section">
+  <h2>Meet Our Chefs</h2>
+  <p>
+    Our culinary team brings together decades of experience in Mediterranean
+    cuisine. Led by Executive Chef Marco Rossi, our kitchen team is dedicated to
+    creating dishes that honor tradition while delighting modern palates.
+  </p>
+
+  <p>
+    Chef Marco trained in some of Italy's finest restaurants before joining the
+    Little Lemon family. His passion for authentic flavors and innovative
+    techniques ensures that every dish that leaves our kitchen is a work of art.
+  </p>
+</div>
+
+<div class="about-section">
+  <h2>Our Philosophy</h2>
+  <p>
+    At Little Lemon, we believe that great food brings people together. Whether
+    you're joining us for a casual lunch, celebrating a special occasion, or
+    simply catching up with friends over dinner, we strive to make every visit
+    memorable.
+  </p>
+
+  <p>
+    We're committed to sustainability, supporting local producers, and creating
+    a positive impact in our community. When you dine with us, you're not just
+    enjoying a meal—you're becoming part of our extended family.
+  </p>
+</div>
+{% endblock %}

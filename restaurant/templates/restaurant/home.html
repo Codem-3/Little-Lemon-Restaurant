@@ -1,0 +1,136 @@
+{% extends 'restaurant/base.html' %} {% block title %}Home - Little Lemon
+Restaurant{% endblock %} {% block extra_css %}
+<style>
+  .hero {
+    background: linear-gradient(135deg, #f39c12, #e67e22);
+    color: white;
+    padding: 4rem 0;
+    text-align: center;
+    border-radius: 10px;
+    margin-bottom: 3rem;
+  }
+
+  .hero h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+  }
+
+  .hero p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+  }
+
+  .btn {
+    display: inline-block;
+    background-color: #2c3e50;
+    color: white;
+    padding: 1rem 2rem;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+  }
+
+  .btn:hover {
+    background-color: #34495e;
+  }
+
+  .features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin: 3rem 0;
+  }
+
+  .feature-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+  }
+
+  .feature-card h3 {
+    color: #f39c12;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+  }
+
+  .feature-card p {
+    color: #666;
+    line-height: 1.6;
+  }
+
+  .welcome-section {
+    background: white;
+    padding: 3rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin: 2rem 0;
+  }
+
+  .welcome-section h2 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    text-align: center;
+  }
+
+  .welcome-section p {
+    color: #666;
+    text-align: center;
+    font-size: 1.1rem;
+    line-height: 1.8;
+  }
+</style>
+{% endblock %} {% block content %}
+<div class="hero">
+  <h1>Welcome to Little Lemon</h1>
+  <p>Experience the finest Mediterranean cuisine in the heart of the city</p>
+  <a href="{% url 'menu' %}" class="btn">View Our Menu</a>
+</div>
+
+<div class="welcome-section">
+  <h2>About Little Lemon</h2>
+  <p>
+    Little Lemon is a charming neighborhood bistro that serves simple food and
+    classic cocktails in a lively but casual environment. We would love to hear
+    more about your experience with us!
+  </p>
+</div>
+
+<div class="features">
+  <div class="feature-card">
+    <h3>Fresh Ingredients</h3>
+    <p>
+      We source the finest local and Mediterranean ingredients to create dishes
+      that are both delicious and authentic.
+    </p>
+  </div>
+
+  <div class="feature-card">
+    <h3>Expert Chefs</h3>
+    <p>
+      Our experienced chefs bring traditional Mediterranean recipes to life with
+      modern culinary techniques.
+    </p>
+  </div>
+
+  <div class="feature-card">
+    <h3>Cozy Atmosphere</h3>
+    <p>
+      Enjoy your meal in our warm and inviting dining room, perfect for intimate
+      dinners or casual gatherings.
+    </p>
+  </div>
+</div>
+
+<div class="welcome-section">
+  <h2>Visit Us Today</h2>
+  <p>
+    Whether you're looking for a quick lunch or a memorable dinner experience,
+    Little Lemon offers something special for every occasion.
+    <a href="{% url 'book' %}" style="color: #f39c12">Make a reservation</a>
+    today!
+  </p>
+</div>
+{% endblock %}
